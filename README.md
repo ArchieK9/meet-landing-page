@@ -6,6 +6,7 @@ This is a solution to the [Meet landing page challenge on Frontend Mentor](https
 
 - [Overview](#overview)
   - [The challenge](#the-challenge)
+  - [Features](#features)
   - [Screenshot](#screenshot)
   - [Links](#links)
 - [My process](#my-process)
@@ -14,12 +15,22 @@ This is a solution to the [Meet landing page challenge on Frontend Mentor](https
 
 ## Overview
 
+A responsive landing page for a virtual meeting and group chat platform, built with HTML, CSS, and JavaScript.
+
 ### The challenge
 
 Users should be able to:
 
 - View the optimal layout depending on their device's screen size
 - See hover states for interactive elements
+
+### Features
+
+- Responsive design for desktop, tablet, and mobile screens
+- Clean and modern UI layout
+- Hero section with call-to-action buttons
+- Image-based content sections for collaboration use cases
+- Structured footer with download prompt
 
 ### Screenshot
 
